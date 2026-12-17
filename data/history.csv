@@ -21339,3 +21339,18 @@ datetime,city,country,continent,temp_c,feels_like_c,temp_min_c,temp_max_c,humidi
 2026-12-17 12:09,Dubai,Emirados Árabes,Oriente Médio,27.6,26.1,21.1,29.1,31,13.7,0.0,0,Céu limpo,DayClear.webp,1,2026-12-17T06:57,2026-12-17T17:32,1015.6,5.0,34.2,69,180
 2026-12-17 10:09,Cairo,Egito,África,13.9,12.9,8.2,19.7,76,6.4,0.0,2,Parcialmente nublado,DayPartialCloudy.webp,1,2026-12-17T06:44,2026-12-17T16:57,1022.8,2.3,26.2,63,232
 2026-12-17 19:09,Sydney,Austrália,Oceania,24.3,25.9,21.5,27.1,80,17.6,0.0,3,Nublado,DayCumulusCongestus.webp,1,2026-12-17T05:39,2026-12-17T20:03,1010.6,1.4,27.1,90,37
+2026-12-17 12:30,São Paulo,Brasil,América do Sul,23.0,25.4,19.2,25.1,69,7.7,0.0,3,Nublado,DayCumulusCongestus.webp,1,2026-12-17T05:15,2026-12-17T18:50,1014.2,1.6,31.3,100,111
+2026-12-17 12:30,Rio de Janeiro,Brasil,América do Sul,23.8,26.8,22.5,24.9,92,14.6,0.1,53,Chuvisco,drizzle.webp,1,2026-12-17T05:02,2026-12-17T18:35,1013.5,1.1,5.8,100,167
+2026-12-17 12:30,Buenos Aires,Argentina,América do Sul,31.2,30.9,22.5,31.8,35,17.0,0.0,3,Nublado,DayCumulusCongestus.webp,1,2026-12-17T05:35,2026-12-17T20:04,1007.3,7.5,47.1,99,306
+2026-12-17 09:30,Mexico City,México,América Central,15.8,14.6,10.4,23.8,54,2.2,0.0,0,Céu limpo,DayClear.webp,1,2026-12-17T07:03,2026-12-17T18:01,1022.2,1.5,40.8,16,312
+2026-12-17 11:30,Havana,Cuba,América Central,27.1,32.3,22.6,28.5,78,2.6,0.0,2,Parcialmente nublado,DayPartialCloudy.webp,1,2026-12-17T08:04,2026-12-17T18:47,1018.1,2.6,34.4,57,164
+2026-12-17 10:30,Miami,EUA,América do Norte,21.8,25.5,20.6,22.7,93,3.5,1.8,63,Chuva,DayRain.webp,1,2026-12-17T07:00,2026-12-17T17:33,1019.7,0.5,2.5,100,77
+2026-12-17 10:30,New York,EUA,América do Norte,3.5,0.2,0.0,5.0,75,7.4,0.0,0,Céu limpo,DayClear.webp,1,2026-12-17T07:14,2026-12-17T16:30,1024.5,1.4,22.5,2,307
+2026-12-17 15:30,London,Reino Unido,Europa,9.6,6.3,4.7,9.8,78,15.8,0.0,2,Parcialmente nublado,DayPartialCloudy.webp,1,2026-12-17T08:01,2026-12-17T15:52,1005.1,0.0,19.9,72,185
+2026-12-17 16:30,Paris,França,Europa,10.8,8.6,9.2,11.2,80,10.1,0.0,3,Nublado,DayCumulusCongestus.webp,1,2026-12-17T08:38,2026-12-17T16:54,1009.6,0.5,12.0,99,163
+2026-12-17 18:30,Moscow,Rússia,Europa,-0.8,-4.8,-7.1,0.4,94,11.2,0.0,3,Nublado,NightOvercast.webp,0,2026-12-17T08:54,2026-12-17T15:56,1016.9,0.0,18.6,100,213
+2026-12-17 22:30,Bangkok,Tailândia,Ásia,29.2,35.6,26.8,33.7,80,3.8,0.0,3,Nublado,NightOvercast.webp,0,2026-12-17T06:34,2026-12-17T17:53,1011.8,0.0,18.8,88,155
+2026-12-18 00:30,Tokyo,Japão,Ásia,4.8,3.0,2.7,15.4,96,3.2,0.0,0,Céu limpo,NightFullMoonClear.webp,0,2026-12-18T06:45,2026-12-18T16:30,1012.5,0.0,0.2,0,270
+2026-12-17 19:30,Dubai,Emirados Árabes,Oriente Médio,24.9,27.1,21.1,29.4,66,5.2,0.0,0,Céu limpo,NightFullMoonClear.webp,0,2026-12-17T06:57,2026-12-17T17:32,1013.6,0.0,27.2,23,25
+2026-12-17 17:30,Cairo,Egito,África,17.9,15.5,8.2,19.6,45,9.1,0.0,1,Principalmente limpo,NightPartialClean.webp,0,2026-12-17T06:44,2026-12-17T16:57,1022.1,0.1,29.4,36,304
+2026-12-18 02:30,Sydney,Austrália,Oceania,21.0,20.1,19.9,22.9,81,25.1,0.0,3,Nublado,NightOvercast.webp,0,2026-12-18T05:39,2026-12-18T20:03,1015.8,0.0,16.9,100,185
