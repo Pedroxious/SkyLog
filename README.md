@@ -5,11 +5,11 @@
 ### Monitoramento climático em tempo real de 15 cidades ao redor do mundo
 
 [![SkyLog Live](https://img.shields.io/badge/SkyLog%20Live-Acessar%20Web%20App-000000?style=for-the-badge&logoColor=white)](https://pedroxious.github.io/skylog/)
-[![Registros CSV](https://img.shields.io/badge/Histórico%20CSV-21710%20Registros-2E8B57?style=for-the-badge)](data/history.csv)
+[![Registros CSV](https://img.shields.io/badge/Histórico%20CSV-21725%20Registros-2E8B57?style=for-the-badge)](data/history.csv)
 
 ---
 
-### Sync Ativo • Última atualização: 18:45 (BRT)
+### Sync Ativo • Última atualização: 22:52 (BRT)
 *Projeto em expansão, operando com automações no GitHub Actions para manter métricas globais atualizadas em tempo real. Consulte o link superior para a versão Web.*
 
 <img src="VisualLog/ShowcaseV2.png" width="800" alt="SkyLog Showcase"/>
@@ -31,28 +31,28 @@
       <img src="cards/sao_paulo.svg?v=2" alt="Card São Paulo"/>
     </td>
     <td align="center" width="50%">
-      <img src="conditions/DayCumulusCongestus.webp" width="380" alt="Condição em tempo real Nublado"/>
+      <img src="conditions/NightOvercast.webp" width="380" alt="Condição em tempo real Nublado"/>
     </td>
   </tr>
 </table>
 
 | Parâmetro | Medição em Tempo Real |
 |:---:|:---:|
-| Temperatura | 27.1°C (Sensação: 31.5°C) |
-| Variação Diária | 21.5°C — 32.9°C |
-| Umidade / Pressão | 72% / 1014.3 hPa |
-| Vento / Direção | 2.5 km/h (Direção: 356°) |
-| UV / Visibilidade | 1.4 / 30.1 km |
+| Temperatura | 24.5°C (Sensação: 28.8°C) |
+| Variação Diária | 21.5°C — 33.9°C |
+| Umidade / Pressão | 83% / 1015.4 hPa |
+| Vento / Direção | 2.7 km/h (Direção: 20°) |
+| UV / Visibilidade | 0.0 / 25.6 km |
 | Condição Atual | Nublado |
-| Horário Local | 18:45 |
+| Horário Local | 22:52 |
 
 ### Previsão para os Próximos Dias
 
 | Dia | Condição | Temperatura | Índice UV Máximo | Precipitação Prevista |
 |:---:|:---:|:---:|:---:|:---:|
-| Hoje | ⛈️ Tempestade | 21.5°C a 32.9°C | UV: 10 | Precip: 10.2 mm |
-| Amanhã | 🌧️ Chuva | 21.5°C a 32.9°C | UV: 10 | Precip: 2.0 mm |
-| 24/12 | 🌦️ Chuvisco | 21.6°C a 34.4°C | UV: 10 | Precip: 2.2 mm |
+| Hoje | 🌦️ Chuvisco | 21.5°C a 33.9°C | UV: 10 | Precip: 1.8 mm |
+| Amanhã | 🌦️ Chuvisco | 21.8°C a 34.7°C | UV: 10 | Precip: 1.2 mm |
+| 24/12 | 🌦️ Chuvisco | 22.3°C a 35.5°C | UV: 10 | Precip: 1.1 mm |
 
 
 </div>
@@ -78,21 +78,21 @@
 
 | Parâmetro | Medição em Tempo Real |
 |:---:|:---:|
-| Temperatura | 28.4°C (Sensação: 34.7°C) |
-| Variação Diária | 25.6°C — 32.6°C |
-| Umidade / Pressão | 85% / 1012.4 hPa |
-| Vento / Direção | 5.8 km/h (Direção: 158°) |
-| UV / Visibilidade | 1.0 / 17.7 km |
+| Temperatura | 30.1°C (Sensação: 36.4°C) |
+| Variação Diária | 25.6°C — 33.0°C |
+| Umidade / Pressão | 77% / 1012.7 hPa |
+| Vento / Direção | 5.4 km/h (Direção: 42°) |
+| UV / Visibilidade | 0.0 / 29.5 km |
 | Condição Atual | Nublado |
-| Horário Local | 18:45 |
+| Horário Local | 22:52 |
 
 ### Previsão para os Próximos Dias
 
 | Dia | Condição | Temperatura | Índice UV Máximo | Precipitação Prevista |
 |:---:|:---:|:---:|:---:|:---:|
-| Hoje | 🌦️ Chuvisco | 25.6°C a 32.6°C | UV: 10 | Precip: 0.2 mm |
-| Amanhã | 🌫️ Neblina | 26.7°C a 33.7°C | UV: 10 | Precip: 0.0 mm |
-| 24/12 | ☁️ Nublado | 27.4°C a 35.9°C | UV: 10 | Precip: 0.0 mm |
+| Hoje | 🌫️ Neblina | 25.6°C a 33.0°C | UV: 10 | Precip: 0.0 mm |
+| Amanhã | 🌦️ Chuvisco | 27.0°C a 36.4°C | UV: 9 | Precip: 0.2 mm |
+| 24/12 | ☁️ Nublado | 27.4°C a 34.9°C | UV: 10 | Precip: 0.0 mm |
 
 
 </div>
@@ -111,28 +111,28 @@
       <img src="cards/buenos_aires.svg?v=2" alt="Card Buenos Aires"/>
     </td>
     <td align="center" width="50%">
-      <img src="conditions/DayRain.webp" width="380" alt="Condição em tempo real Chuva"/>
+      <img src="conditions/RainHail.webp" width="380" alt="Condição em tempo real Granizo"/>
     </td>
   </tr>
 </table>
 
 | Parâmetro | Medição em Tempo Real |
 |:---:|:---:|
-| Temperatura | 25.3°C (Sensação: 29.4°C) |
-| Variação Diária | 23.5°C — 29.4°C |
-| Umidade / Pressão | 87% / 1003.6 hPa |
-| Vento / Direção | 9.8 km/h (Direção: 24°) |
-| UV / Visibilidade | 0.4 / 2.6 km |
-| Condição Atual | Chuva |
-| Horário Local | 18:45 |
+| Temperatura | 23.0°C (Sensação: 27.0°C) |
+| Variação Diária | 22.9°C — 30.3°C |
+| Umidade / Pressão | 93% / 1007.1 hPa |
+| Vento / Direção | 5.5 km/h (Direção: 113°) |
+| UV / Visibilidade | 0.0 / 2.1 km |
+| Condição Atual | Granizo |
+| Horário Local | 22:52 |
 
 ### Previsão para os Próximos Dias
 
 | Dia | Condição | Temperatura | Índice UV Máximo | Precipitação Prevista |
 |:---:|:---:|:---:|:---:|:---:|
-| Hoje | ⛈️ Tempestade | 23.5°C a 29.4°C | UV: 9 | Precip: 8.4 mm |
-| Amanhã | 🌧️ Chuva | 23.8°C a 31.9°C | UV: 9 | Precip: 2.1 mm |
-| 24/12 | 🌨️ Granizo | 22.1°C a 27.8°C | UV: 8 | Precip: 4.7 mm |
+| Hoje | 🌨️ Granizo | 22.9°C a 30.3°C | UV: 9 | Precip: 12.0 mm |
+| Amanhã | ⛈️ Tempestade | 21.6°C a 28.0°C | UV: 8 | Precip: 23.3 mm |
+| 24/12 | 🌦️ Chuvisco | 24.3°C a 29.8°C | UV: 8 | Precip: 0.2 mm |
 
 
 </div>
@@ -151,28 +151,28 @@
       <img src="cards/mexico_city.svg?v=2" alt="Card Mexico City"/>
     </td>
     <td align="center" width="50%">
-      <img src="conditions/DayClear.webp" width="380" alt="Condição em tempo real Céu limpo"/>
+      <img src="conditions/NightFullMoonClear.webp" width="380" alt="Condição em tempo real Céu limpo"/>
     </td>
   </tr>
 </table>
 
 | Parâmetro | Medição em Tempo Real |
 |:---:|:---:|
-| Temperatura | 25.1°C (Sensação: 23.4°C) |
-| Variação Diária | 11.1°C — 25.2°C |
-| Umidade / Pressão | 26% / 1005.9 hPa |
-| Vento / Direção | 2.3 km/h (Direção: 252°) |
-| UV / Visibilidade | 5.2 / 50.9 km |
+| Temperatura | 18.6°C (Sensação: 16.7°C) |
+| Variação Diária | 10.8°C — 25.3°C |
+| Umidade / Pressão | 48% / 1011.4 hPa |
+| Vento / Direção | 8.5 km/h (Direção: 148°) |
+| UV / Visibilidade | 0.0 / 42.9 km |
 | Condição Atual | Céu limpo |
-| Horário Local | 15:45 |
+| Horário Local | 19:52 |
 
 ### Previsão para os Próximos Dias
 
 | Dia | Condição | Temperatura | Índice UV Máximo | Precipitação Prevista |
 |:---:|:---:|:---:|:---:|:---:|
-| Hoje | ☁️ Nublado | 11.1°C a 25.2°C | UV: 7 | Precip: 0.0 mm |
-| Amanhã | 🌦️ Chuvisco | 11.4°C a 24.2°C | UV: 7 | Precip: 0.1 mm |
-| 24/12 | 🌦️ Chuvisco | 10.8°C a 25.1°C | UV: 6 | Precip: 1.6 mm |
+| Hoje | ☁️ Nublado | 10.8°C a 25.3°C | UV: 7 | Precip: 0.0 mm |
+| Amanhã | 🌤️ Principalmente limpo | 11.2°C a 24.1°C | UV: 7 | Precip: 0.0 mm |
+| 24/12 | 🌦️ Chuvisco | 12.5°C a 23.9°C | UV: 6 | Precip: 0.3 mm |
 
 
 </div>
@@ -191,28 +191,28 @@
       <img src="cards/havana.svg?v=2" alt="Card Havana"/>
     </td>
     <td align="center" width="50%">
-      <img src="conditions/drizzle.webp" width="380" alt="Condição em tempo real Chuvisco"/>
+      <img src="conditions/NightPartialClean.webp" width="380" alt="Condição em tempo real Principalmente limpo"/>
     </td>
   </tr>
 </table>
 
 | Parâmetro | Medição em Tempo Real |
 |:---:|:---:|
-| Temperatura | 26.4°C (Sensação: 30.5°C) |
-| Variação Diária | 21.8°C — 28.4°C |
-| Umidade / Pressão | 78% / 1011.8 hPa |
-| Vento / Direção | 7.0 km/h (Direção: 154°) |
-| UV / Visibilidade | 1.2 / 7.1 km |
-| Condição Atual | Chuvisco |
-| Horário Local | 17:45 |
+| Temperatura | 23.8°C (Sensação: 27.4°C) |
+| Variação Diária | 21.8°C — 28.7°C |
+| Umidade / Pressão | 89% / 1012.9 hPa |
+| Vento / Direção | 9.1 km/h (Direção: 120°) |
+| UV / Visibilidade | 0.0 / 34.3 km |
+| Condição Atual | Principalmente limpo |
+| Horário Local | 21:52 |
 
 ### Previsão para os Próximos Dias
 
 | Dia | Condição | Temperatura | Índice UV Máximo | Precipitação Prevista |
 |:---:|:---:|:---:|:---:|:---:|
-| Hoje | 🌦️ Chuvisco | 21.8°C a 28.4°C | UV: 5 | Precip: 1.7 mm |
-| Amanhã | 🌦️ Chuvisco | 22.5°C a 30.0°C | UV: 6 | Precip: 0.1 mm |
-| 24/12 | 🌦️ Chuvisco | 24.1°C a 29.6°C | UV: 6 | Precip: 0.2 mm |
+| Hoje | 🌦️ Chuvisco | 21.8°C a 28.7°C | UV: 5 | Precip: 0.1 mm |
+| Amanhã | 🌦️ Chuvisco | 22.6°C a 29.8°C | UV: 6 | Precip: 0.1 mm |
+| 24/12 | 🌦️ Chuvisco | 24.5°C a 30.0°C | UV: 6 | Precip: 0.1 mm |
 
 
 </div>
@@ -231,28 +231,28 @@
       <img src="cards/miami.svg?v=2" alt="Card Miami"/>
     </td>
     <td align="center" width="50%">
-      <img src="conditions/DayCumulusCongestus.webp" width="380" alt="Condição em tempo real Nublado"/>
+      <img src="conditions/NightPartialClean.webp" width="380" alt="Condição em tempo real Principalmente limpo"/>
     </td>
   </tr>
 </table>
 
 | Parâmetro | Medição em Tempo Real |
 |:---:|:---:|
-| Temperatura | 22.5°C (Sensação: 24.5°C) |
+| Temperatura | 22.0°C (Sensação: 23.9°C) |
 | Variação Diária | 21.0°C — 26.2°C |
-| Umidade / Pressão | 85% / 1015.6 hPa |
-| Vento / Direção | 12.1 km/h (Direção: 131°) |
-| UV / Visibilidade | 0.6 / 15.9 km |
-| Condição Atual | Nublado |
-| Horário Local | 16:45 |
+| Umidade / Pressão | 89% / 1016.2 hPa |
+| Vento / Direção | 13.9 km/h (Direção: 117°) |
+| UV / Visibilidade | 0.0 / 13.8 km |
+| Condição Atual | Principalmente limpo |
+| Horário Local | 20:52 |
 
 ### Previsão para os Próximos Dias
 
 | Dia | Condição | Temperatura | Índice UV Máximo | Precipitação Prevista |
 |:---:|:---:|:---:|:---:|:---:|
-| Hoje | 🌦️ Chuvisco | 21.0°C a 26.2°C | UV: 5 | Precip: 0.2 mm |
-| Amanhã | 🌤️ Principalmente limpo | 22.4°C a 25.8°C | UV: 5 | Precip: 0.0 mm |
-| 24/12 | 🌦️ Chuvisco | 19.2°C a 26.9°C | UV: 5 | Precip: 1.4 mm |
+| Hoje | 🌦️ Chuvisco | 21.0°C a 26.2°C | UV: 5 | Precip: 0.5 mm |
+| Amanhã | ☁️ Nublado | 22.4°C a 25.9°C | UV: 5 | Precip: 0.0 mm |
+| 24/12 | 🌦️ Chuvisco | 19.3°C a 27.0°C | UV: 5 | Precip: 2.0 mm |
 
 
 </div>
@@ -278,21 +278,21 @@
 
 | Parâmetro | Medição em Tempo Real |
 |:---:|:---:|
-| Temperatura | 5.2°C (Sensação: 1.5°C) |
+| Temperatura | 2.7°C (Sensação: -0.6°C) |
 | Variação Diária | 0.3°C — 8.4°C |
-| Umidade / Pressão | 55% / 1025.3 hPa |
-| Vento / Direção | 7.7 km/h (Direção: 153°) |
-| UV / Visibilidade | 0.5 / 33.1 km |
+| Umidade / Pressão | 74% / 1027.3 hPa |
+| Vento / Direção | 7.1 km/h (Direção: 146°) |
+| UV / Visibilidade | 0.0 / 21.3 km |
 | Condição Atual | Céu limpo |
-| Horário Local | 16:45 |
+| Horário Local | 20:52 |
 
 ### Previsão para os Próximos Dias
 
 | Dia | Condição | Temperatura | Índice UV Máximo | Precipitação Prevista |
 |:---:|:---:|:---:|:---:|:---:|
 | Hoje | ☁️ Nublado | 0.3°C a 8.4°C | UV: 3 | Precip: 0.0 mm |
-| Amanhã | 🌦️ Chuvisco | 0.1°C a 13.8°C | UV: 1 | Precip: 0.2 mm |
-| 24/12 | 🌧️ Chuva | 8.5°C a 15.2°C | UV: 0 | Precip: 59.3 mm |
+| Amanhã | 🌦️ Chuvisco | 0.6°C a 15.0°C | UV: 1 | Precip: 0.5 mm |
+| 24/12 | 🌧️ Chuva | 9.4°C a 15.2°C | UV: 0 | Precip: 62.2 mm |
 
 
 </div>
@@ -318,21 +318,21 @@
 
 | Parâmetro | Medição em Tempo Real |
 |:---:|:---:|
-| Temperatura | 6.8°C (Sensação: 4.3°C) |
-| Variação Diária | 4.8°C — 8.5°C |
-| Umidade / Pressão | 77% / 1017.4 hPa |
-| Vento / Direção | 6.1 km/h (Direção: 235°) |
-| UV / Visibilidade | 0.0 / 11.2 km |
+| Temperatura | 6.6°C (Sensação: 3.7°C) |
+| Variação Diária | 6.3°C — 12.1°C |
+| Umidade / Pressão | 77% / 1018.3 hPa |
+| Vento / Direção | 8.6 km/h (Direção: 227°) |
+| UV / Visibilidade | 0.0 / 18.6 km |
 | Condição Atual | Nublado |
-| Horário Local | 21:45 |
+| Horário Local | 01:52 |
 
 ### Previsão para os Próximos Dias
 
 | Dia | Condição | Temperatura | Índice UV Máximo | Precipitação Prevista |
 |:---:|:---:|:---:|:---:|:---:|
-| Hoje | ☁️ Nublado | 4.8°C a 8.5°C | UV: 0 | Precip: 0.0 mm |
-| Amanhã | 🌦️ Chuvisco | 6.7°C a 12.1°C | UV: 0 | Precip: 0.5 mm |
-| 24/12 | 🌦️ Chuvisco | 9.4°C a 13.1°C | UV: 0 | Precip: 0.2 mm |
+| Hoje | 🌦️ Chuvisco | 6.3°C a 12.1°C | UV: 0 | Precip: 0.2 mm |
+| Amanhã | 🌦️ Chuvisco | 9.1°C a 13.5°C | UV: 0 | Precip: 0.1 mm |
+| 25/12 | 🌦️ Chuvisco | 11.9°C a 13.5°C | UV: 1 | Precip: 0.0 mm |
 
 
 </div>
@@ -358,21 +358,21 @@
 
 | Parâmetro | Medição em Tempo Real |
 |:---:|:---:|
-| Temperatura | 6.1°C (Sensação: 3.9°C) |
-| Variação Diária | 6.1°C — 9.7°C |
-| Umidade / Pressão | 87% / 1019.8 hPa |
-| Vento / Direção | 5.2 km/h (Direção: 295°) |
-| UV / Visibilidade | 0.0 / 27.1 km |
+| Temperatura | 6.3°C (Sensação: 4.0°C) |
+| Variação Diária | 6.1°C — 10.4°C |
+| Umidade / Pressão | 85% / 1022.7 hPa |
+| Vento / Direção | 5.4 km/h (Direção: 262°) |
+| UV / Visibilidade | 0.0 / 31.9 km |
 | Condição Atual | Nublado |
-| Horário Local | 22:45 |
+| Horário Local | 02:52 |
 
 ### Previsão para os Próximos Dias
 
 | Dia | Condição | Temperatura | Índice UV Máximo | Precipitação Prevista |
 |:---:|:---:|:---:|:---:|:---:|
-| Hoje | 🌧️ Chuva | 6.1°C a 9.7°C | UV: 1 | Precip: 11.7 mm |
-| Amanhã | ☁️ Nublado | 5.6°C a 10.0°C | UV: 1 | Precip: 0.0 mm |
-| 24/12 | ☁️ Nublado | 6.9°C a 11.0°C | UV: 1 | Precip: 0.0 mm |
+| Hoje | 🌧️ Chuva | 6.1°C a 10.4°C | UV: 1 | Precip: 0.0 mm |
+| Amanhã | ☁️ Nublado | 6.8°C a 10.8°C | UV: 1 | Precip: 0.0 mm |
+| 25/12 | ☁️ Nublado | 8.2°C a 11.6°C | UV: 1 | Precip: 0.0 mm |
 
 
 </div>
@@ -398,21 +398,21 @@
 
 | Parâmetro | Medição em Tempo Real |
 |:---:|:---:|
-| Temperatura | 2.3°C (Sensação: -0.4°C) |
-| Variação Diária | 0.9°C — 2.5°C |
-| Umidade / Pressão | 93% / 1026.9 hPa |
-| Vento / Direção | 5.4 km/h (Direção: 172°) |
-| UV / Visibilidade | 0.0 / 45.1 km |
+| Temperatura | 2.0°C (Sensação: -1.4°C) |
+| Variação Diária | 1.0°C — 3.0°C |
+| Umidade / Pressão | 91% / 1028.2 hPa |
+| Vento / Direção | 9.5 km/h (Direção: 171°) |
+| UV / Visibilidade | 0.0 / 28.5 km |
 | Condição Atual | Nublado |
-| Horário Local | 00:45 |
+| Horário Local | 04:52 |
 
 ### Previsão para os Próximos Dias
 
 | Dia | Condição | Temperatura | Índice UV Máximo | Precipitação Prevista |
 |:---:|:---:|:---:|:---:|:---:|
-| Hoje | 🌧️ Chuva | 0.9°C a 2.5°C | UV: 0 | Precip: 0.1 mm |
-| Amanhã | 🌨️ Neve | 0.4°C a 1.1°C | UV: 0 | Precip: 0.5 mm |
-| 25/12 | 🌨️ Granizo | -2.5°C a 0.4°C | UV: 0 | Precip: 0.2 mm |
+| Hoje | 🌧️ Chuva | 1.0°C a 3.0°C | UV: 0 | Precip: 0.1 mm |
+| Amanhã | 🌧️ Chuva | 0.1°C a 1.0°C | UV: 0 | Precip: 0.1 mm |
+| 25/12 | 🌨️ Granizo | -2.8°C a 0.1°C | UV: 0 | Precip: 3.5 mm |
 
 
 </div>
@@ -431,28 +431,28 @@
       <img src="cards/bangkok.svg?v=2" alt="Card Bangkok"/>
     </td>
     <td align="center" width="50%">
-      <img src="conditions/NightOvercast.webp" width="380" alt="Condição em tempo real Nublado"/>
+      <img src="conditions/DayCumulusCongestus.webp" width="380" alt="Condição em tempo real Nublado"/>
     </td>
   </tr>
 </table>
 
 | Parâmetro | Medição em Tempo Real |
 |:---:|:---:|
-| Temperatura | 23.6°C (Sensação: 27.9°C) |
-| Variação Diária | 23.0°C — 32.1°C |
-| Umidade / Pressão | 88% / 1012.6 hPa |
-| Vento / Direção | 2.1 km/h (Direção: 322°) |
-| UV / Visibilidade | 0.0 / 14.5 km |
+| Temperatura | 25.2°C (Sensação: 28.1°C) |
+| Variação Diária | 22.2°C — 33.1°C |
+| Umidade / Pressão | 69% / 1015.8 hPa |
+| Vento / Direção | 3.3 km/h (Direção: 354°) |
+| UV / Visibilidade | 0.8 / 19.9 km |
 | Condição Atual | Nublado |
-| Horário Local | 04:45 |
+| Horário Local | 08:52 |
 
 ### Previsão para os Próximos Dias
 
 | Dia | Condição | Temperatura | Índice UV Máximo | Precipitação Prevista |
 |:---:|:---:|:---:|:---:|:---:|
-| Hoje | ☁️ Nublado | 23.0°C a 32.1°C | UV: 7 | Precip: 0.0 mm |
-| Amanhã | ☁️ Nublado | 22.5°C a 32.3°C | UV: 7 | Precip: 0.0 mm |
-| 25/12 | 🌦️ Chuvisco | 23.6°C a 34.1°C | UV: 7 | Precip: 0.6 mm |
+| Hoje | ☁️ Nublado | 22.2°C a 33.1°C | UV: 7 | Precip: 0.0 mm |
+| Amanhã | ☁️ Nublado | 22.4°C a 32.5°C | UV: 6 | Precip: 0.0 mm |
+| 25/12 | 🌦️ Chuvisco | 23.7°C a 33.9°C | UV: 7 | Precip: 0.2 mm |
 
 
 </div>
@@ -471,27 +471,27 @@
       <img src="cards/tokyo.svg?v=2" alt="Card Tokyo"/>
     </td>
     <td align="center" width="50%">
-      <img src="conditions/NightFullMoonClear.webp" width="380" alt="Condição em tempo real Céu limpo"/>
+      <img src="conditions/DayClear.webp" width="380" alt="Condição em tempo real Céu limpo"/>
     </td>
   </tr>
 </table>
 
 | Parâmetro | Medição em Tempo Real |
 |:---:|:---:|
-| Temperatura | 1.5°C (Sensação: -1.1°C) |
-| Variação Diária | 1.5°C — 12.2°C |
-| Umidade / Pressão | 88% / 1030.4 hPa |
-| Vento / Direção | 3.2 km/h (Direção: 333°) |
-| UV / Visibilidade | 0.0 / 11.9 km |
+| Temperatura | 8.3°C (Sensação: 5.8°C) |
+| Variação Diária | 1.4°C — 12.3°C |
+| Umidade / Pressão | 57% / 1029.9 hPa |
+| Vento / Direção | 2.5 km/h (Direção: 352°) |
+| UV / Visibilidade | 1.9 / 43.7 km |
 | Condição Atual | Céu limpo |
-| Horário Local | 06:45 |
+| Horário Local | 10:52 |
 
 ### Previsão para os Próximos Dias
 
 | Dia | Condição | Temperatura | Índice UV Máximo | Precipitação Prevista |
 |:---:|:---:|:---:|:---:|:---:|
-| Hoje | 🌧️ Chuva | 1.5°C a 12.2°C | UV: 3 | Precip: 1.6 mm |
-| Amanhã | 🌧️ Chuva | 6.0°C a 15.2°C | UV: 3 | Precip: 19.6 mm |
+| Hoje | 🌧️ Chuva | 1.4°C a 12.3°C | UV: 3 | Precip: 2.4 mm |
+| Amanhã | 🌧️ Chuva | 5.8°C a 15.1°C | UV: 3 | Precip: 15.7 mm |
 | 25/12 | 🌧️ Chuva | 5.7°C a 10.2°C | UV: 1 | Precip: 4.4 mm |
 
 
@@ -518,21 +518,21 @@
 
 | Parâmetro | Medição em Tempo Real |
 |:---:|:---:|
-| Temperatura | 20.2°C (Sensação: 19.0°C) |
-| Variação Diária | 18.1°C — 23.3°C |
-| Umidade / Pressão | 53% / 1020.5 hPa |
-| Vento / Direção | 8.5 km/h (Direção: 28°) |
-| UV / Visibilidade | 0.0 / 28.7 km |
+| Temperatura | 18.0°C (Sensação: 16.5°C) |
+| Variação Diária | 17.5°C — 22.8°C |
+| Umidade / Pressão | 56% / 1020.3 hPa |
+| Vento / Direção | 8.4 km/h (Direção: 43°) |
+| UV / Visibilidade | 0.0 / 30.9 km |
 | Condição Atual | Céu limpo |
-| Horário Local | 01:45 |
+| Horário Local | 05:52 |
 
 ### Previsão para os Próximos Dias
 
 | Dia | Condição | Temperatura | Índice UV Máximo | Precipitação Prevista |
 |:---:|:---:|:---:|:---:|:---:|
-| Hoje | ☀️ Céu limpo | 18.1°C a 23.3°C | UV: 5 | Precip: 0.0 mm |
-| Amanhã | ☀️ Céu limpo | 16.7°C a 23.1°C | UV: 5 | Precip: 0.0 mm |
-| 25/12 | ☀️ Céu limpo | 16.5°C a 22.9°C | UV: 5 | Precip: 0.0 mm |
+| Hoje | ☀️ Céu limpo | 17.5°C a 22.8°C | UV: 5 | Precip: 0.0 mm |
+| Amanhã | ☀️ Céu limpo | 16.0°C a 23.3°C | UV: 5 | Precip: 0.0 mm |
+| 25/12 | ☀️ Céu limpo | 16.3°C a 22.9°C | UV: 5 | Precip: 0.0 mm |
 
 
 </div>
@@ -551,28 +551,28 @@
       <img src="cards/cairo.svg?v=2" alt="Card Cairo"/>
     </td>
     <td align="center" width="50%">
-      <img src="conditions/NightPartialCloudy.webp" width="380" alt="Condição em tempo real Parcialmente nublado"/>
+      <img src="conditions/NightOvercast.webp" width="380" alt="Condição em tempo real Nublado"/>
     </td>
   </tr>
 </table>
 
 | Parâmetro | Medição em Tempo Real |
 |:---:|:---:|
-| Temperatura | 12.6°C (Sensação: 10.3°C) |
-| Variação Diária | 7.8°C — 24.5°C |
-| Umidade / Pressão | 48% / 1018.1 hPa |
-| Vento / Direção | 3.6 km/h (Direção: 143°) |
-| UV / Visibilidade | 0.0 / 30.1 km |
-| Condição Atual | Parcialmente nublado |
-| Horário Local | 23:45 |
+| Temperatura | 11.1°C (Sensação: 9.2°C) |
+| Variação Diária | 10.6°C — 24.2°C |
+| Umidade / Pressão | 57% / 1017.0 hPa |
+| Vento / Direção | 1.5 km/h (Direção: 135°) |
+| UV / Visibilidade | 0.0 / 28.6 km |
+| Condição Atual | Nublado |
+| Horário Local | 03:52 |
 
 ### Previsão para os Próximos Dias
 
 | Dia | Condição | Temperatura | Índice UV Máximo | Precipitação Prevista |
 |:---:|:---:|:---:|:---:|:---:|
-| Hoje | ☁️ Nublado | 7.8°C a 24.5°C | UV: 4 | Precip: 0.0 mm |
-| Amanhã | ☁️ Nublado | 11.1°C a 23.9°C | UV: 4 | Precip: 0.0 mm |
-| 24/12 | ☁️ Nublado | 12.1°C a 28.4°C | UV: 3 | Precip: 0.0 mm |
+| Hoje | ☁️ Nublado | 10.6°C a 24.2°C | UV: 3 | Precip: 0.0 mm |
+| Amanhã | ☁️ Nublado | 13.0°C a 27.2°C | UV: 3 | Precip: 0.0 mm |
+| 25/12 | ☁️ Nublado | 12.5°C a 22.5°C | UV: 4 | Precip: 0.0 mm |
 
 
 </div>
@@ -598,21 +598,21 @@
 
 | Parâmetro | Medição em Tempo Real |
 |:---:|:---:|
-| Temperatura | 28.3°C (Sensação: 27.5°C) |
-| Variação Diária | 21.1°C — 33.3°C |
-| Umidade / Pressão | 46% / 1008.6 hPa |
-| Vento / Direção | 18.8 km/h (Direção: 324°) |
-| UV / Visibilidade | 1.9 / 38.2 km |
+| Temperatura | 34.4°C (Sensação: 35.3°C) |
+| Variação Diária | 20.9°C — 34.2°C |
+| Umidade / Pressão | 32% / 1004.3 hPa |
+| Vento / Direção | 20.3 km/h (Direção: 11°) |
+| UV / Visibilidade | 8.8 / 43.6 km |
 | Condição Atual | Céu limpo |
-| Horário Local | 08:45 |
+| Horário Local | 12:52 |
 
 ### Previsão para os Próximos Dias
 
 | Dia | Condição | Temperatura | Índice UV Máximo | Precipitação Prevista |
 |:---:|:---:|:---:|:---:|:---:|
-| Hoje | 🌨️ Granizo | 21.1°C a 33.3°C | UV: 9 | Precip: 14.4 mm |
-| Amanhã | ⛈️ Tempestade | 14.7°C a 22.3°C | UV: 8 | Precip: 12.0 mm |
-| 25/12 | 🌧️ Chuva | 14.5°C a 17.9°C | UV: 1 | Precip: 9.6 mm |
+| Hoje | 🌨️ Granizo | 20.9°C a 34.2°C | UV: 9 | Precip: 17.2 mm |
+| Amanhã | ⛈️ Tempestade | 15.0°C a 21.5°C | UV: 9 | Precip: 15.9 mm |
+| 25/12 | 🌨️ Granizo | 14.6°C a 17.5°C | UV: 6 | Precip: 60.2 mm |
 
 
 </div>
@@ -627,9 +627,9 @@
 
 | Estatística | Valor |
 |:---:|:---:|
-| Total de registros | 21710 |
+| Total de registros | 21725 |
 | Primeiro registro | `datetime` |
-| Último registro | `2026-12-23 08:45` |
+| Último registro | `2026-12-23 12:52` |
 | Temperatura mais alta | **46.1°C** — Dubai |
 | Temperatura mais baixa | **-9.5°C** — Moscow |
 
