@@ -22228,3 +22228,18 @@ datetime,city,country,continent,temp_c,feels_like_c,temp_min_c,temp_max_c,humidi
 2027-01-01 05:01,Dubai,Emirados Árabes,Oriente Médio,21.3,22.7,20.4,22.3,74,6.4,0.0,0,Céu limpo,NightFullMoonClear.webp,0,2027-01-01T07:04,2027-01-01T17:40,1014.2,0.0,22.8,100,133
 2027-01-01 03:01,Cairo,Egito,África,9.5,8.3,8.4,19.4,87,3.7,0.0,0,Céu limpo,NightFullMoonClear.webp,0,2027-01-01T06:50,2027-01-01T17:06,1024.1,0.0,21.7,5,349
 2027-01-01 12:01,Sydney,Austrália,Oceania,20.2,19.7,15.7,20.7,56,20.8,0.0,0,Céu limpo,DayClear.webp,1,2027-01-01T05:47,2027-01-01T20:09,1015.8,6.8,35.6,16,190
+2027-01-01 06:02,São Paulo,Brasil,América do Sul,22.8,26.2,22.5,33.7,89,6.5,0.0,3,Nublado,DayCumulusCongestus.webp,1,2027-01-01T05:23,2027-01-01T18:56,1017.5,0.1,14.6,100,120
+2027-01-01 06:02,Rio de Janeiro,Brasil,América do Sul,27.6,34.1,26.0,32.2,88,3.1,0.0,1,Principalmente limpo,DayPartialClean.webp,1,2027-01-01T05:10,2027-01-01T18:41,1015.3,0.1,14.4,23,329
+2027-01-01 06:02,Buenos Aires,Argentina,América do Sul,17.9,17.5,17.9,28.7,70,7.9,0.0,0,Céu limpo,DayClear.webp,1,2027-01-01T05:44,2027-01-01T20:09,1020.9,0.0,46.3,0,294
+2027-01-01 03:02,Mexico City,México,América Central,10.6,7.8,8.4,24.6,38,1.5,0.0,0,Céu limpo,NightFullMoonClear.webp,0,2027-01-01T07:10,2027-01-01T18:09,1020.1,0.0,50.9,0,14
+2027-01-01 05:02,Havana,Cuba,América Central,20.3,20.9,20.1,23.5,84,13.8,0.1,53,Chuvisco,NightRain.webp,0,2027-01-01T08:10,2027-01-01T18:55,1017.5,0.0,4.9,70,36
+2027-01-01 04:02,Miami,EUA,América do Norte,13.7,13.0,12.5,21.7,94,10.8,0.0,0,Céu limpo,NightFullMoonClear.webp,0,2027-01-01T07:07,2027-01-01T17:41,1019.1,0.0,12.7,9,349
+2027-01-01 04:02,New York,EUA,América do Norte,-1.1,-4.4,-2.4,5.7,83,4.4,0.0,0,Céu limpo,NightFullMoonClear.webp,0,2027-01-01T07:19,2027-01-01T16:39,1025.0,0.0,18.3,0,24
+2027-01-01 09:02,London,Reino Unido,Europa,4.6,1.3,2.6,4.7,96,13.0,0.7,63,Chuva,DayRain.webp,1,2027-01-01T08:06,2027-01-01T16:01,979.4,0.0,4.2,100,86
+2027-01-01 10:02,Paris,França,Europa,6.4,1.0,4.7,11.0,85,27.0,0.3,61,Chuva,DayRain.webp,1,2027-01-01T08:43,2027-01-01T17:04,988.0,0.0,4.3,100,181
+2027-01-01 12:02,Moscow,Rússia,Europa,0.8,-3.7,-0.8,1.4,84,14.5,0.0,3,Nublado,DayCumulusCongestus.webp,1,2027-01-01T08:59,2027-01-01T16:06,1018.7,0.6,31.1,99,157
+2027-01-01 16:02,Bangkok,Tailândia,Ásia,35.2,36.0,24.9,36.5,28,3.6,0.0,1,Principalmente limpo,DayPartialClean.webp,1,2027-01-01T06:41,2027-01-01T18:01,1011.0,3.5,26.8,30,117
+2027-01-01 18:02,Tokyo,Japão,Ásia,4.4,-0.1,1.3,14.5,42,10.0,0.0,0,Céu limpo,NightFullMoonClear.webp,0,2027-01-01T06:51,2027-01-01T16:38,1003.4,0.0,57.3,0,322
+2027-01-01 13:02,Dubai,Emirados Árabes,Oriente Médio,19.9,18.9,19.6,22.5,81,22.4,0.6,0,Céu limpo,DayClear.webp,1,2027-01-01T07:04,2027-01-01T17:40,1017.0,1.1,3.3,100,259
+2027-01-01 11:02,Cairo,Egito,África,16.2,14.0,8.4,19.2,55,10.3,0.0,1,Principalmente limpo,DayPartialClean.webp,1,2027-01-01T06:50,2027-01-01T17:06,1024.3,3.2,25.8,23,25
+2027-01-01 20:02,Sydney,Austrália,Oceania,19.6,18.4,15.7,21.2,72,18.4,0.0,0,Céu limpo,DayClear.webp,1,2027-01-01T05:47,2027-01-01T20:09,1019.0,0.3,29.2,0,161
